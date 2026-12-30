@@ -1,0 +1,5 @@
+Font: 여기어때 잘난체 2 (Jalnan2)
+Copyright: (주) 여기어때컴퍼니 (GC Company Corp.)
+Official font source and licensing terms: https://gccompany.co.kr/font
+Official usage guide: https://drive.google.com/file/d/1TFGKe-QLRnx2IHpJO3ZH3pVUYjQwMx7L/view?usp=sharing
+The original, unmodified OTF is used for Korean headings on this website.
