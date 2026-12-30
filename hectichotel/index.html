@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hectic Hotel</title>
+<meta name="claude:search" content="Homepage for Hectic Hotel (우당탕 호텔), a hotel time-management mobile game by B7 Studio. Shows the logo, gameplay screenshots, main features and guest characters, with an English and Korean switch.">
+<meta name="description" content="Run a busy hotel full of time travelers. Hectic Hotel is a time-management game by B7 Studio, coming soon to Google Play.">
+<meta property="og:title" content="Hectic Hotel: Guests from Beyond Time">
+<meta property="og:description" content="Run a busy hotel full of time travelers. Coming soon to Google Play.">
+<meta property="og:image" content="https://b7squirrel.com/hectichotel/img/fever.jpg">
+<link rel="icon" href="img/icon.jpg">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Nunito:wght@600;800&family=Jua&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#3D1C0A;--cream:#FFF6E6;--gold:#FCC85C;--sand:#F6DDB4;color-scheme:light}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font:600 19px/1.6 Nunito,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;word-break:keep-all}
+[data-lang=en] [lang=ko],[data-lang=ko] [lang=en]{display:none!important}
+h1,h2,figcaption,.pill,.brand{font-family:Fredoka,Jua,sans-serif}
+h2{margin:0 0 12px;font-size:clamp(28px,4vw,38px);line-height:1.2}
+p{margin:0}
+img{max-width:100%}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;padding:10px clamp(16px,4vw,40px);background:var(--ink);color:var(--cream)}
+nav a{color:var(--cream);text-decoration:none;padding:10px 12px}
+nav a:hover,footer a:hover{color:var(--gold)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:22px}
+.brand img{width:44px;height:44px;border-radius:10px}
+.links{display:flex;flex-wrap:wrap;align-items:center;gap:4px}
+.lang{display:flex;gap:4px;margin-left:8px}
+.lang button{min-height:40px;padding:0 14px;border:2px solid var(--cream);border-radius:22px;background:transparent;color:var(--cream);font:800 14px Nunito,sans-serif;cursor:pointer}
+.lang button[aria-pressed=true]{background:var(--cream);color:var(--ink)}
+header{display:flex;flex-direction:column;align-items:center;gap:20px;padding:48px 20px 56px;text-align:center;background:repeating-conic-gradient(from 0deg at 50% 30%,#FFD680 0 10deg,var(--gold) 10deg 20deg)}
+header h1{margin:0;width:100%;max-width:620px}
+header h1 img{display:block;width:100%}
+h1 .ko{display:block;font:400 clamp(56px,13vw,108px)/1.15 Jua,sans-serif;color:var(--cream);-webkit-text-stroke:14px var(--ink);paint-order:stroke fill}
+.sub{font:700 clamp(18px,3vw,24px) Fredoka,Jua,sans-serif;letter-spacing:.02em}
+.lead{font:700 clamp(22px,4vw,30px)/1.35 Fredoka,Jua,sans-serif;max-width:720px}
+.pill{display:inline-block;padding:14px 32px;border-radius:40px;background:var(--ink);color:var(--cream);font-size:22px;font-weight:700}
+.shot{width:100%;height:auto;border-radius:22px;border:5px solid var(--ink);display:block}
+header .shot{max-width:940px;margin-top:8px}
+main>section{padding:72px clamp(16px,4vw,32px)}
+.features{max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:64px}
+.feature{display:flex;flex-wrap:wrap;align-items:center;gap:32px}
+.feature.flip{flex-direction:row-reverse}
+.feature .shot{flex:1 1 440px;min-width:0}
+.feature .text{flex:1 1 300px}
+#guests{background:var(--sand);text-align:center}
+.cast{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:32px 48px;margin-top:32px}
+figure{margin:0;font-weight:700}
+figure img{display:block;height:170px;margin:0 auto 8px}
+.end{text-align:center;background:var(--gold);padding-bottom:0!important;border-bottom:5px solid var(--ink)}
+.crew{display:flex;justify-content:center;align-items:flex-end;gap:24px;margin-top:40px}
+.crew img{height:110px;min-width:0;object-fit:contain}
+.crew .boss{height:210px}
+footer{display:flex;flex-wrap:wrap;justify-content:center;gap:12px 28px;padding:32px 20px;background:var(--ink);color:var(--cream);font-size:15px}
+footer a{color:var(--cream)}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+<div class="brand"><img src="img/icon.jpg" alt=""><span lang="en">Hectic Hotel</span><span lang="ko">우당탕 호텔</span></div>
+<div class="links">
+<a href="#play"><span lang="en">How to play</span><span lang="ko">게임 소개</span></a>
+<a href="#guests"><span lang="en">Guests</span><span lang="ko">손님들</span></a>
+<a href="#contact"><span lang="en">Support</span><span lang="ko">문의</span></a>
+<div class="lang" role="group" aria-label="Language">
+<button type="button" data-set="en" aria-pressed="true">EN</button>
+<button type="button" data-set="ko" aria-pressed="false">한국어</button>
+</div>
+</div>
+</nav>
+<header>
+<h1><span lang="en"><img src="img/logo.png" alt="Hectic Hotel"></span><span lang="ko" class="ko">우당탕 호텔</span></h1>
+<p class="sub" lang="en">Guests from Beyond Time</p><p class="sub" lang="ko">시간 너머의 손님들</p>
+<p class="lead" lang="en">Run a busy hotel full of time travelers!</p><p class="lead" lang="ko">시간 여행자로 북적이는 호텔을 운영하세요!</p>
+<div class="pill"><span lang="en">Coming soon to Google Play</span><span lang="ko">Google Play 출시 예정</span></div>
+<img class="shot" src="img/fever.jpg" alt="Fever time in the western hotel" width="1280" height="720">
+</header>
+<main>
+<section id="play"><div class="features">
+<article class="feature">
+<img class="shot" src="img/western.jpg" alt="Western hotel stage" loading="lazy" width="1280" height="720">
+<div class="text"><h2 lang="en">Check them in, fast</h2><h2 lang="ko">빠르게 체크인</h2><p lang="en">Guide guests to their rooms, then bring drinks, sandwiches and cake before their patience runs out.</p><p lang="ko">손님을 객실로 안내하고, 인내심이 바닥나기 전에 음료와 샌드위치, 케이크를 가져다주세요.</p></div>
+</article>
+<article class="feature flip">
+<img class="shot" src="img/kraken.jpg" alt="Kraken attacking the pirate ship hotel" loading="lazy" width="1280" height="720">
+<div class="text"><h2 lang="en">Chase off a nosy kraken</h2><h2 lang="ko">크라켄을 쫓아내세요</h2><p lang="en">Patch leaks, catch fish for sushi and keep the ship running while tentacles shake the hull.</p><p lang="ko">촉수가 배를 흔드는 동안 새는 곳을 막고, 초밥용 물고기를 잡으며 영업을 이어가세요.</p></div>
+</article>
+<article class="feature">
+<img class="shot" src="img/upgrades.jpg" alt="Upgrade screen" loading="lazy" width="1280" height="720">
+<div class="text"><h2 lang="en">Grow your hotel</h2><h2 lang="ko">호텔 키우기</h2><p lang="en">Upgrade your staff and supplies, chain deliveries into combos and set off FEVER time.</p><p lang="ko">직원과 비품을 업그레이드하고, 연속 배달로 콤보를 쌓아 피버 타임을 터뜨리세요.</p></div>
+</article>
+</div></section>
+<section id="guests">
+<h2 lang="en">Meet the guests</h2><h2 lang="ko">손님들을 만나보세요</h2>
+<div class="cast">
+<figure><img src="img/hawk.png" alt="" loading="lazy"><figcaption><span lang="en">Captain Hawk</span><span lang="ko">선장 호크</span></figcaption></figure>
+<figure><img src="img/mari.png" alt="" loading="lazy"><figcaption><span lang="en">Captain Mari</span><span lang="ko">선장 마리</span></figcaption></figure>
+<figure><img src="img/rolande.png" alt="" loading="lazy"><figcaption><span lang="en">Dame Rolande</span><span lang="ko">기사 롤랑드</span></figcaption></figure>
+<figure><img src="img/agent.png" alt="" loading="lazy"><figcaption><span lang="en">Time Agent</span><span lang="ko">시간 요원</span></figcaption></figure>
+<figure><img src="img/mermaid.png" alt="" loading="lazy"><figcaption><span lang="en">Mermaid</span><span lang="ko">인어</span></figcaption></figure>
+</div>
+</section>
+<section class="end">
+<h2 lang="en">Your front desk is waiting</h2><h2 lang="ko">프런트가 기다리고 있어요</h2>
+<div class="pill"><span lang="en">Coming soon to Google Play</span><span lang="ko">Google Play 출시 예정</span></div>
+<div class="crew" aria-hidden="true"><img src="img/staff1.png" alt=""><img class="boss" src="img/manager.png" alt=""><img src="img/staff2.png" alt=""></div>
+</section>
+</main>
+<footer id="contact">
+<span>© 2026 B7 Studio</span>
+<a href="https://b7squirrel.com/hectichotel-privacy.html"><span lang="en">Privacy Policy</span><span lang="ko">개인정보처리방침</span></a>
+<a href="mailto:quacksurvivors.support@gmail.com">quacksurvivors.support@gmail.com</a>
+</footer>
+<script>
+(function(){
+var root=document.documentElement,buttons=document.querySelectorAll('[data-set]');
+function set(l){root.dataset.lang=l;root.lang=l;document.title=l==='ko'?'우당탕 호텔':'Hectic Hotel';buttons.forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set===l)})}
+var saved;try{saved=localStorage.getItem('hh_lang')}catch(e){}
+set(saved||((navigator.language||'').indexOf('ko')===0?'ko':'en'));
+buttons.forEach(function(b){b.addEventListener('click',function(){set(b.dataset.set);try{localStorage.setItem('hh_lang',b.dataset.set)}catch(e){}})});
+})();
+</script>
+</body>
+</html>
